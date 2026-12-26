@@ -1,0 +1,5 @@
+{
+  "private": true,
+  "scripts": { "test": "node cycle.mjs" },
+  "dependencies": { "e2e": "0.26.1" }
+}
